@@ -1,0 +1,8 @@
+work/
+tmp/
+singularity/
+results/*
+!results/multiqc_report.html
+!results/pipeline_info/**
+.DS_Store
+*.swp
